@@ -3,6 +3,8 @@ AIM:  Install and understand Docker container, Node js, Java and Hyperledger Fab
 Ethereumandperform necessary software installation on local machine/create instance on cloud to run.
 _________________________________________________________________________________________________________
 
+Blockchain is a distributed digital ledger (record book) that stores transactions in a series of connected blocks.
+
 • Docker & Containers: Docker is a platform that packages an application and its dependencies into isolated 
 units called containers. This ensures your blockchain nodes run identically across local machines and cloud servers.
 
