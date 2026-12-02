@@ -3,6 +3,10 @@ AIM: Interact with a blockchain network. Execute transactions and requests again
 blockchain network by creating an app to test the network and its rules.
 _____________________________________________________________________________
 
+Blockchain is a distributed digital ledger (record book) that stores transactions 
+in a series of connected blocks.
+______________________________________________________________________________
+
 Commands - 
     > git clone https://github.com/IBM/InteractingWithABlockchainNetwork.git 
     > ls
