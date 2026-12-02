@@ -1,5 +1,16 @@
 '''
 AIM: Create and deploy a block chain network using Hyperledger Fabric SDK for Java on Ubuntu 22.04 LTS.
+___________________________________________________________________________________________________________
+
+Hyperledger Fabric is an open-source, private enterprise blockchain framework hosted by the Linux Foundation.
+
+A channel is a private "subnet" of communication between two or more specific network members. 
+Each channel has its own separate ledger, ensuring data privacy and confidentiality from other organizations on the same network.
+____________________________________________________________________________________________________________
+
+To deploy a Hyperledger Fabric blockchain network and interact with it using Java on 
+Ubuntu 22.04 LTS, you will spin up the containerized Fabric network using Docker and 
+connect a Java client application via the Fabric Gateway SDK (the modern replacement for the legacy fabric-sdk-java).
 
 Step 1: Check if curl is installed. 
 Command: curl --version
