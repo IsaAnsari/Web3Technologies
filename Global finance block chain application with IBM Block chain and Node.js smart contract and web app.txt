@@ -10,6 +10,9 @@ Each channel has its own separate ledger, ensuring data privacy and confidential
 
 A smart contract is a computer program stored and executed on a blockchain that automatically performs
 predefined operations when specified conditions are satisfied.
+
+• Node.js & Java: Both are runtime environments used to write smart contracts (called chaincode in Hyperledger) 
+and build client applications (SDKs) that interact with the blockchain.
 ____________________________________________________________________________________________________________
 
 CODE - 
