@@ -3,6 +3,15 @@ AIM: Create a global finance block chain application with IBM Block chain Platfo
 Develop a Node.js smart contract and web app for a Global Finance with block chain use case
 ___________________________________________________________________________________________________________
 
+Hyperledger Fabric is an open-source, private enterprise blockchain framework hosted by the Linux Foundation.
+
+A channel is a private "subnet" of communication between two or more specific network members. 
+Each channel has its own separate ledger, ensuring data privacy and confidentiality from other organizations on the same network.
+
+A smart contract is a computer program stored and executed on a blockchain that automatically performs
+predefined operations when specified conditions are satisfied.
+____________________________________________________________________________________________________________
+
 CODE - 
 
 //SPDX-License-Identifier: MIT
