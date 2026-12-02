@@ -2,6 +2,8 @@
 AIM: Create and deploy a block chain network using Hyperledger Fabric SDK for Java on Ubuntu 22.04 LTS.
 ___________________________________________________________________________________________________________
 
+Blockchain is a distributed digital ledger (record book) that stores transactions in a series of connected blocks.
+
 Hyperledger Fabric is an open-source, private enterprise blockchain framework hosted by the Linux Foundation.
 
 A channel is a private "subnet" of communication between two or more specific network members. 
