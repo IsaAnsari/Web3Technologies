@@ -3,6 +3,12 @@ AIM: Use block chain to track fitness club rewards.
 Build a web app that uses Hyperledger Fabric to track and trace member rewards.
 ________________________________________________________________________________
 
+Hyperledger Fabric is an open-source, private enterprise blockchain framework hosted by the Linux Foundation.
+
+A channel is a private "subnet" of communication between two or more specific network members. 
+Each channel has its own separate ledger, ensuring data privacy and confidentiality from other organizations on the same network.
+____________________________________________________________________________________________________________
+
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.0;
 
