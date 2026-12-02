@@ -1,5 +1,5 @@
 '''
-AIM: Create and deploy a block chain network using Hyperledger Fabric SDKfor JavaonUbuntu22.04 LTS.
+AIM: Create and deploy a block chain network using Hyperledger Fabric SDK for Java on Ubuntu 22.04 LTS.
 
 Step 1: Check if curl is installed. 
 Command: curl --version
