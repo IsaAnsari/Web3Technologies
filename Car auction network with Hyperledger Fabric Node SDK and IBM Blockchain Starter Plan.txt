@@ -7,7 +7,7 @@ Hyperledger Fabric is an open-source, private enterprise blockchain framework ho
 
 A channel is a private "subnet" of communication between two or more specific network members. 
 Each channel has its own separate ledger, ensuring data privacy and confidentiality from other organizations on the same network.
-____________________________________________________________________________________________________________
+__________________________________________________________________________________________________________
 
 CODE - 
 
