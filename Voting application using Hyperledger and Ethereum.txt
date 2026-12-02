@@ -2,6 +2,14 @@
 Aim: Develop a voting application using Hyperledger and Ethereum.
 __________________________________________________________________________
 
+Blockchain is a distributed digital ledger (record book) that stores transactions in a series of connected blocks.
+
+• Hyperledger Fabric: Hyperledger Fabric is an open-source, private enterprise blockchain framework hosted by the Linux Foundation.
+
+• Ethereum: Ethereum is a decentralized, public (permissionless) blockchain platform that runs smart contracts 
+(typically written in Solidity) on the Ethereum Virtual Machine (EVM).
+___________________________________________________________________________________________________
+
 Code –
 ______
 
