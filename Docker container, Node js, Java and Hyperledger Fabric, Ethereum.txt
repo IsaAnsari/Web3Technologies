@@ -9,9 +9,7 @@ units called containers. This ensures your blockchain nodes run identically acro
 • Node.js & Java: Both are runtime environments used to write smart contracts (called chaincode in Hyperledger) 
 and build client applications (SDKs) that interact with the blockchain.
 
-• Hyperledger Fabric: Hosted by the Linux Foundation, Hyperledger Fabric is a private, permissioned enterprise 
-blockchain framework. Participants are known and verified, and networks consist of peer nodes, ordering services, 
-and certificate authorities.
+• Hyperledger Fabric: Hyperledger Fabric is an open-source, private enterprise blockchain framework hosted by the Linux Foundation.
 
 • Ethereum: Ethereum is a decentralized, public (permissionless) blockchain platform that runs smart contracts 
 (typically written in Solidity) on the Ethereum Virtual Machine (EVM).
