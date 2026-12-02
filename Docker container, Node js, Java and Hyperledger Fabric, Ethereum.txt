@@ -1,6 +1,21 @@
 '''
 AIM:  Install and understand Docker container, Node js, Java and Hyperledger Fabric, 
 Ethereumandperform necessary software installation on local machine/create instance on cloud to run.
+_________________________________________________________________________________________________________
+
+• Docker & Containers: Docker is a platform that packages an application and its dependencies into isolated 
+units called containers. This ensures your blockchain nodes run identically across local machines and cloud servers.
+
+• Node.js & Java: Both are runtime environments used to write smart contracts (called chaincode in Hyperledger) 
+and build client applications (SDKs) that interact with the blockchain.
+
+• Hyperledger Fabric: Hosted by the Linux Foundation, Hyperledger Fabric is a private, permissioned enterprise 
+blockchain framework. Participants are known and verified, and networks consist of peer nodes, ordering services, 
+and certificate authorities.
+
+• Ethereum: Ethereum is a decentralized, public (permissionless) blockchain platform that runs smart contracts 
+(typically written in Solidity) on the Ethereum Virtual Machine (EVM).
+
 
 STEPS:
 ______
