@@ -10,7 +10,7 @@ ________________________________________________________________________________
 
 To deploy a Hyperledger Fabric blockchain network and interact with it using Java on 
 Ubuntu 22.04 LTS, you will spin up the containerized Fabric network using Docker and 
-connect a Java client application via the Fabric Gateway SDK (the modern replacement for the legacy fabric-sdk-java).
+connect a Java client application via the Fabric Gateway SDK.
 
 Step 1: Check if curl is installed. 
 Command: curl --version
