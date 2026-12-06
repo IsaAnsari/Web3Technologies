@@ -6,8 +6,8 @@ Blockchain is a distributed digital ledger (record book) that stores transaction
 
 • Hyperledger Fabric: Hyperledger Fabric is an open-source, private enterprise blockchain framework hosted by the Linux Foundation.
 
-• Ethereum: Ethereum is a decentralized, public (permissionless) blockchain platform that runs smart contracts 
-(typically written in Solidity) on the Ethereum Virtual Machine (EVM).
+• Ethereum: is an open-source, decentralized platform that provides a programmable blockchain environment
+for developing smart contracts and decentralized applications.
 ___________________________________________________________________________________________________
 
 Code –
