@@ -1,5 +1,5 @@
 '''
-AIM:  Install and understand Docker container, Node js, Java and Hyperledger Fabric, 
+AIM: Install and understand Docker container, Node js, Java and Hyperledger Fabric, 
 Ethereumandperform necessary software installation on local machine/create instance on cloud to run.
 ________________________________________________________________________________________________________
 
