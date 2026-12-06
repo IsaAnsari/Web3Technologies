@@ -8,6 +8,12 @@ Blockchain is a distributed digital ledger (record book) that stores transaction
 • Docker & Containers: Docker is a platform that packages an application and its dependencies into isolated 
 units called containers. This ensures your blockchain nodes run identically across local machines and cloud servers.
 
+                    OR
+
+Docker is an open-source software platform used to build, share, and run applications consistently across 
+different computing environments, while a Docker container is a lightweight, standalone package that 
+holds an application and everything it needs to run.
+
 • Node.js & Java: Both are runtime environments used to write smart contracts (called chaincode in Hyperledger) 
 and build client applications (SDKs) that interact with the blockchain.
 
